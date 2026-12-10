@@ -1,0 +1,24 @@
+2026-12-10 15:14:57 [main] INFO  com.stqa.umami.base.BaseTest - Navigating to base URL: http://umami-demo.ddev.site/
+2026-12-10 15:14:58 [main] INFO  com.stqa.umami.listeners.TestListener - Starting test: verifyHomePageAndNavigation
+2026-12-10 15:14:58 [main] INFO  com.stqa.umami.listeners.TestListener - Test PASSED: verifyHomePageAndNavigation
+2026-12-10 15:14:58 [main] INFO  com.stqa.umami.base.BaseTest - Closing WebDriver
+2026-12-10 15:14:59 [main] INFO  com.stqa.umami.base.BaseTest - Navigating to base URL: http://umami-demo.ddev.site/
+2026-12-10 15:15:00 [main] INFO  com.stqa.umami.listeners.TestListener - Starting test: verifyArticlesListingAndDetail
+2026-12-10 15:15:00 [main] INFO  com.stqa.umami.listeners.TestListener - Test PASSED: verifyArticlesListingAndDetail
+2026-12-10 15:15:01 [main] INFO  com.stqa.umami.base.BaseTest - Closing WebDriver
+2026-12-10 15:15:01 [main] INFO  com.stqa.umami.base.BaseTest - Navigating to base URL: http://umami-demo.ddev.site/
+2026-12-10 15:15:02 [main] INFO  com.stqa.umami.listeners.TestListener - Starting test: verifyRecipeDetailPageContent
+2026-12-10 15:15:02 [main] INFO  com.stqa.umami.listeners.TestListener - Test PASSED: verifyRecipeDetailPageContent
+2026-12-10 15:15:03 [main] INFO  com.stqa.umami.base.BaseTest - Closing WebDriver
+2026-12-10 15:15:03 [main] INFO  com.stqa.umami.base.BaseTest - Navigating to base URL: http://umami-demo.ddev.site/
+2026-12-10 15:15:04 [main] INFO  com.stqa.umami.listeners.TestListener - Starting test: verifyLanguageSwitcherEnToEs
+2026-12-10 15:15:04 [main] INFO  com.stqa.umami.listeners.TestListener - Test PASSED: verifyLanguageSwitcherEnToEs
+2026-12-10 15:15:05 [main] INFO  com.stqa.umami.base.BaseTest - Closing WebDriver
+2026-12-10 15:15:07 [main] INFO  com.stqa.umami.base.BaseTest - Navigating to base URL: http://umami-demo.ddev.site/
+2026-12-10 15:15:07 [main] INFO  com.stqa.umami.listeners.TestListener - Starting test: verifyRecipesListingPage
+2026-12-10 15:15:07 [main] INFO  com.stqa.umami.listeners.TestListener - Test PASSED: verifyRecipesListingPage
+2026-12-10 15:15:08 [main] INFO  com.stqa.umami.base.BaseTest - Closing WebDriver
+2026-12-10 15:15:09 [main] INFO  com.stqa.umami.base.BaseTest - Navigating to base URL: http://umami-demo.ddev.site/
+2026-12-10 15:15:11 [main] INFO  com.stqa.umami.listeners.TestListener - Starting test: verifyUserLoginValidation
+2026-12-10 15:15:12 [main] INFO  com.stqa.umami.listeners.TestListener - Test PASSED: verifyUserLoginValidation
+2026-12-10 15:15:12 [main] INFO  com.stqa.umami.base.BaseTest - Closing WebDriver

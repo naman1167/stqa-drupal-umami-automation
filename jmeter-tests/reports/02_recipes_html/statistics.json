@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 75,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 10.199999999999998,
+    "medianResTime" : 8.0,
+    "minResTime" : 4.0,
+    "maxResTime" : 55.0,
+    "pct1ResTime" : 17.0,
+    "pct2ResTime" : 20.0,
+    "pct3ResTime" : 55.0,
+    "throughput" : 15.634771732332707,
+    "receivedKBytesPerSec" : 684.0823366166354,
+    "sentKBytesPerSec" : 2.061224788930582
+  },
+  "GET Recipes Page" : {
+    "transaction" : "GET Recipes Page",
+    "sampleCount" : 75,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 10.199999999999998,
+    "medianResTime" : 8.0,
+    "minResTime" : 4.0,
+    "maxResTime" : 55.0,
+    "pct1ResTime" : 17.0,
+    "pct2ResTime" : 20.0,
+    "pct3ResTime" : 55.0,
+    "throughput" : 15.634771732332707,
+    "receivedKBytesPerSec" : 684.0823366166354,
+    "sentKBytesPerSec" : 2.061224788930582
+  }
+}

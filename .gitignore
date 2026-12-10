@@ -1,0 +1,13 @@
+# Dependencies & Build Artifacts
+selenium-framework/target/
+cypress-e2e/node_modules/
+umami-demo/vendor/
+umami-demo/web/core/
+umami-demo/web/modules/
+umami-demo/web/themes/
+umami-demo/web/profiles/
+umami-demo/web/sites/default/files/
+umami-demo/.ddev/db_snapshots/
+.DS_Store
+*.log
+!selenium-framework/logs/test-execution.log
